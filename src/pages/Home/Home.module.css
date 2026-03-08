@@ -1,0 +1,160 @@
+.hero{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:80px 10%;
+  background:linear-gradient(135deg,#ffebee,#ffcdd2);
+}
+
+.heroText{
+  flex:1;
+}
+
+.heroText h1{
+  font-size:48px;
+  color:#b71c1c;
+}
+
+.heroText span{
+  color:#e53935;
+}
+
+.heroText p{
+  margin-top:20px;
+  font-size:18px;
+}
+
+.primaryBtn{
+  margin-top:20px;
+  padding:12px 25px;
+  background:#c62828;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.heroImage{
+  flex:1;
+  display:flex;
+  justify-content:center;
+}
+
+.heroImage img{
+  width:420px;
+  max-width:100%;
+  border-radius:12px;
+}/* section title */
+
+.sectionTitle{
+  text-align:center;
+  font-size:32px;
+  margin-bottom:40px;
+  color:#b71c1c;
+}
+
+
+/* BLOOD STOCK */
+
+.stockSection{
+  width:100%;
+  padding:80px 10%;
+  text-align:center;
+}
+
+.stockGrid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:30px;
+  margin-top:40px;
+}
+
+.stockCard{
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.stockCard h3{
+  font-size:32px;
+  color:#c62828;
+}
+
+/* WHY SECTION */
+
+.whySection{
+  padding:80px;
+}
+
+.whyGrid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.whyCard{
+  background:white;
+  padding:30px;
+  text-align:center;
+  border-radius:12px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.whyCard:hover{
+  transform:translateY(-6px);
+}
+
+.whyCard h3{
+  margin-top:10px;
+  color:#c62828;
+}
+
+
+/* EMERGENCY */
+
+/* EMERGENCY SECTION */
+
+.emergencySection{
+  width:100%;
+  background:#c62828;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:100px 20px;
+}
+
+.emergencyContent{
+  text-align:center;
+  color:white;
+  max-width:800px;
+}
+
+.emergencyContent h2{
+  font-size:40px;
+  margin-bottom:15px;
+}
+
+.emergencyContent p{
+  font-size:18px;
+  margin-bottom:25px;
+}
+
+.emergencyBtn{
+  padding:14px 30px;
+  background:white;
+  color:#c62828;
+  border:none;
+  border-radius:8px;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.emergencyBtn:hover{
+  background:#ffe5e5;
+  transform:scale(1.05);
+}

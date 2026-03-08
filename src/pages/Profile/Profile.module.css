@@ -1,0 +1,32 @@
+.container{
+display:flex;
+justify-content:center;
+align-items:center;
+height:80vh;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 0 15px rgba(0,0,0,0.1);
+text-align:center;
+width:300px;
+}
+
+.avatar{
+width:120px;
+height:120px;
+border-radius:50%;
+margin-bottom:15px;
+}
+
+.logout{
+margin-top:20px;
+padding:10px 20px;
+background:#c62828;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}

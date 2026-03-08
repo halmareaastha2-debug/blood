@@ -1,0 +1,38 @@
+.dashboard{
+  display:flex;
+  min-height:100vh;
+}
+
+.sidebar{
+  width:220px;
+  background:#c62828;
+  color:white;
+  padding:30px;
+}
+
+.sidebar ul{
+  list-style:none;
+  margin-top:20px;
+}
+
+.sidebar li{
+  margin-bottom:10px;
+}
+
+.main{
+  flex:1;
+  padding:40px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}

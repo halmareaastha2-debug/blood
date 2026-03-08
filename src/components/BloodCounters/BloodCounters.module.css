@@ -1,0 +1,18 @@
+.container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:var(--card);
+  padding:30px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:var(--shadow);
+}
+
+.card h2{
+  font-size:32px;
+  color:var(--primary);
+}

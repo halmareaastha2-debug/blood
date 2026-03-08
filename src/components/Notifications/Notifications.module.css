@@ -1,0 +1,45 @@
+.container{
+position:relative;
+}
+
+/* .bell{
+font-size:20px;
+cursor:pointer;
+position:relative;
+color:white;
+} */
+
+.count{
+position:absolute;
+top:-6px;
+right:-8px;
+background:red;
+color:white;
+font-size:11px;
+padding:3px 6px;
+border-radius:50%;
+}
+
+.dropdown{
+position:absolute;
+top:30px;
+right:0;
+background:white;
+width:250px;
+padding:10px;
+border-radius:6px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+z-index:999;
+color:black;
+}
+
+.dropdown h4{
+margin-bottom:10px;
+color:black;
+}
+
+.item{
+border-bottom:1px solid #eee;
+padding:8px 0;
+color:black;
+}
