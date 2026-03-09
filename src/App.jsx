@@ -2,7 +2,8 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar/Navbar";
 import Footer from "./components/Footer/Footer";
-
+import { useEffect } from "react";
+import { seedSampleData } from "./utils/seedData";
 import Home from "./pages/Home/Home";
 import AddDonor from "./pages/AddDonor/AddDonor";
 import DonorList from "./pages/DonorList/DonorList";
@@ -21,7 +22,9 @@ import Analytics from "./pages/Admin/Analytics";
 import AdminRequests from "./pages/AdminRequests/AdminRequests";
 
 function App() {
-
+useEffect(() => {
+  seedSampleData();
+}, []);
   return (
 
     <BrowserRouter>
