@@ -1,7 +1,12 @@
 import styles from "./Home.module.css"
 import hero from "./bloodHero.jpg"
-
+import { useNavigate } from "react-router-dom";
 function Home(){
+const navigate = useNavigate();
+
+const handleRequest = () => {
+  navigate("/request");
+};
 
   const bloodGroups = [
     {group:"A+",units:12},
@@ -104,22 +109,27 @@ function Home(){
 
 <section className={styles.emergencySection}>
 
-  <div className={styles.emergencyContent}>
+<div className={styles.emergencyContent}>
 
-    <h2>Emergency Blood Needed?</h2>
+<h2>Emergency Blood Needed?</h2>
 
-    <p>
-      Quickly find donors and request blood during emergency situations.
-    </p>
+<p>
+Quickly find donors and request blood during emergency situations.
+</p>
 
-    <button className={styles.emergencyBtn}>
-      Request Blood Now
-    </button>
+<button
+className={styles.emergencyBtn}
+onClick={handleRequest}
+>
+Request Blood Now
+</button>
 
-  </div>
+</div>
 
 </section>
-    </div>
+
+</div>
+
 
   )
 

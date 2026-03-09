@@ -116,45 +116,40 @@
 /* EMERGENCY */
 
 /* EMERGENCY SECTION */
-
 .emergencySection{
-  width:100%;
-  background:#c62828;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  padding:100px 20px;
+background:#c62828;
+color:white;
+padding:80px 20px;
+text-align:center;
 }
 
 .emergencyContent{
-  text-align:center;
-  color:white;
-  max-width:800px;
+max-width:700px;
+margin:auto;
 }
 
 .emergencyContent h2{
-  font-size:40px;
-  margin-bottom:15px;
+font-size:36px;
+margin-bottom:15px;
 }
 
 .emergencyContent p{
-  font-size:18px;
-  margin-bottom:25px;
+font-size:18px;
+margin-bottom:25px;
 }
 
 .emergencyBtn{
-  padding:14px 30px;
-  background:white;
-  color:#c62828;
-  border:none;
-  border-radius:8px;
-  font-size:16px;
-  font-weight:bold;
-  cursor:pointer;
-  transition:0.3s;
+background:white;
+color:#c62828;
+border:none;
+padding:14px 28px;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
 }
 
 .emergencyBtn:hover{
-  background:#ffe5e5;
-  transform:scale(1.05);
+background:#ffeaea;
+transform:scale(1.05);
 }
